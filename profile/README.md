@@ -14,7 +14,7 @@ treats privacy as the foundation, not a feature.
 
 ## What we build
 
-**Privacy-first palm biometrics.** A camera-agnostic, multi-modal palm print and palm vein
+**Privacy-conscious palm biometrics, with people in control.** A camera-agnostic, multi-modal palm print and palm vein
 recognition model, built for commodity RGB+NIR modules, with an edge-first architecture and
 protected, revocable templates.
 
